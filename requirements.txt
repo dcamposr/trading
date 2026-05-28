@@ -1,0 +1,20 @@
+# Datos de mercado
+yfinance==0.2.38
+pandas==2.2.2
+numpy==1.26.4
+
+# Análisis técnico
+ta==0.11.0
+
+# Broker / ejecución de órdenes
+alpaca-py==0.20.0
+
+# Utilidades
+python-dotenv==1.0.1
+pyyaml==6.0.1
+schedule==1.2.2
+loguru==0.7.2
+
+# Pruebas
+pytest==8.2.0
+pytest-cov==5.0.0
