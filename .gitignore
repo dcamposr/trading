@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.env
+
+# Configuración con credenciales (nunca subir al repo)
+config/settings.yml
+
+# Datos y logs
+data/
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Claude Code
+.claude/
